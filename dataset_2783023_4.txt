@@ -1,0 +1,1 @@
+Скачайте train.csv, val.csv и test.csv по ссылке в описании задания и загрузите answer.csv с колонками chat_id, target_price.
