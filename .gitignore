@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+# переписки не публикуем: данные нужно скачать по ссылке из задания и положить в data/
+data/
+candidates_*.pkl
+bert_probs_*.pkl
+model.pkl
+bert_model*
+*.out
+.ipynb_checkpoints/
